@@ -36,7 +36,7 @@ def _determine_type_from_value(value) -> Type:
 
 def _is_array_of_same_type(value) -> bool:
     # Value should be of type list, this is checked earlier, so we do not check this here
-    return len(set(map(lambda val: type(val), value))) == 1
+    return len(set(map(lambda val: type(val), value))) == 1 if value else True
 
 
 def _encode_value(tipe, value=None):
